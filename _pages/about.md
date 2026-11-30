@@ -8,7 +8,7 @@ redirect_from:
 
 Hello, I am Aparajita Marathe (a.k.a Apara)! 
 
-I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and am part of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). I bring justice-oriented values to my research, centering equity and inclusion as I investigate technological impact and use within diverse organizational contexts. My current projects explore how organizations shape equitable participation for people with disabilities. Using a variety of qualitative and quantitative methods, I aim to uncover challenges, highlight opportunities, and inform more inclusive design of socio-technical systems.
+I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and am part of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). I bring justice-oriented values to my research, centering equity and inclusion as I investigate technological use and impact within diverse organizational contexts. My current projects explore how organizations shape equitable participation for people with disabilities. Using a variety of qualitative and quantitative methods, I aim to uncover challenges, highlight opportunities, and inform more inclusive design of socio-technical systems.
 
 Latest News 
 ======
