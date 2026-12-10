@@ -8,11 +8,11 @@ redirect_from:
 
 Hello, I am Aparajita Marathe (a.k.a Apara)! 
 
-I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and am part of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). 
+I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and a member of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). 
 
-Working at the intersection of human-computer interaction (HCI), disability studies, and organizational scholarship, I am interested in how we can reimagine sociotechnical systems to foster more equitable and inclusive futures. My research advances an understanding of accessibility as an organizational practice, examining how accessibility is collectively understood, negotiated, and enacted through organizational structures, technologies, and everyday practices. 
+Working at the intersection of human-computer interaction (HCI), disability studies, and organizational scholarship, I am interested in understanding and reimagining the sociotechnical conditions that shape equitable participation. My current research approaches accessibility as an organizational practice, examining how it is collectively negotiated and enacted in organizational life. 
 
-I draw on ethnographic, qualitative, and quantitative methods to examine these questions across diverse organizational contexts, from technology companies to nonprofit organizations.
+I draw on ethnographic, qualitative, and quantitative methods, paying attention to how people make sense of their worlds, how technologies mediate their interactions, and how institutional norms and priorities shape everyday practices.
 
 Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. My experiences in the technology industry have shaped my interest in the interplay between technology, organizational practices, and equitable participation.
 
