@@ -32,20 +32,21 @@ Work Experience
 
 Awards & Fellowships
 ======
-* 2026 Summer Graduate Scholar, Division of Teaching Excellence and Innovation
-* 2026 Dean's Dissertation Writing Fellowship
-* 2025 Best Paper Award and DEI Recognition, CSCW
-* 2023 Ignite Design Competition - People's Choice Award, MathWorks 
-* 2018 Butterworth Product Development Competition - Second Place, UC Irvine 
-* 2015 Best Speaker Award, St. Francis Institute of Technology
+* Special Recognitions for Outstanding Reviews (CHI 2025, 2026, 2027)
+* Summer Graduate Scholar, Division of Teaching Excellence and Innovation, UC Irvine, Summer 2026 ($5000)
+* Graduate Dean’s Dissertation Fellowship, UC Irvine, Summer 2026 ($5000)
+* Best Paper Award and DEI Recognition, CSCW, Norway 2025
+* Ignite Design Competition - People's Choice Award, MathWorks 2023 
+* Butterworth Product Development Competition, Second Place, UC Irvine 2018 ($6500)
+* Best Speaker Award, St. Francis Institute of Technology, Mumbai 2015
 
 Certifications 
 ======
-* 2026 ASSETS Future Program Committee Training Workshop
-* 2025 Public Speaking, Activate to Captivate, UC Irvine
-* 2024 Mentoring Excellence Certificate Program, UC Irvine  
-* 2023 Responsible Conduct of Research, CITI Program
-* 2023 Social/ Behavioral Investigators, CITI Program
+* ASSETS Future Program Committee Training Workshop 2026
+* Public Speaking, Activate to Captivate, UC Irvine 2025
+* Mentoring Excellence Certificate Program, UC Irvine 2024
+* Responsible Conduct of Research, CITI Program 2023
+* Social/Behavioral Investigators, CITI Program 2023
 
 Publications (Peer Reviewed)
 ======
@@ -57,8 +58,10 @@ Publications (Peer Reviewed)
 
 * Gupta, S., Tanenbaum, T. J., Muralikumar, M. D., & **Marathe, A. S.** (2020). _Investigating roleplaying and identity transformation in a virtual reality narrative experience_. In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (pp. 1-13).
 
-Other Publications
+Other Publications _(lightly peer-reviewed)_
 ======
+* **Marathe, A. S.**, Carreras, B. N., Sharma, V., Das, M., & Piper, A. M. (2026). Work in Progress: Re-imagining Workplace Accessibility in Diverse Organizational Contexts. In Proceedings of the 2026 Companion of the Computer-Supported Cooperative Work and Social Computing (pp. 699-702).
+
 * Sharma, V., Wani, A. S., Marée, R., Becker, C., Schuler, D., **Marathe, A.**, ... & Tuli, A. (2025). _Challenging the Growth Narrative in and Through HCI_. XRDS: Crossroads, The ACM Magazine for Students, 31(4), 12-18.
 
 * **Marathe, A.**, _Rethinking Accessibility with Post-Growth HCI_, Position Paper for Post-growth HCI Workshop, CHI (2025)
@@ -68,38 +71,38 @@ Other Publications
   
 Talks, Guest Lectures, Panels, & Presentations
 ======
-* 2025 Guest Lecture, ICT & Global Development, Georgia Tech
-* 2025 Student Competition Judge, Design@UCI, UC Irvine
-* 2025 Panel Speaker, Design@UCI, UC Irvine 
-* 2022 Ted-style talk titled "Design for accessibility - A step towards an equitable future", UXIndia, Hyderabad
-* 2021 Mentor, UXPA, Boston
+* Panel Speaker, course “Research in HCI,” UC Irvine, 2026
+* Guest Lecture, course “ICT & Global Development,” Georgia Tech, 2025
+* Student Competition Judge, Design@UCI, UC Irvine, 2025
+* Panel Speaker, Design@UCI, UC Irvine, 2025
+* TED-style Talk, “Design for Accessibility: A Step Towards an Equitable Future,” UXIndia, 2022
+* Mentor Roundtable, UXPA, Boston, 2021
 
 Teaching
 ======
 **Masters Courses**
-* 2024 (Fall) Teaching Assistant, Overview of HCID, UC Irvine
-* 2024 (Spring) Teaching Assistant, MHCID Capstone Project, UC Irvine
-* 2023 (Fall) Teaching Assistant, User Needs Analysis, UC Irvine
+* Teaching Assistant, Overview of HCI+D, UC Irvine Fall 2024
+* Teaching Assistant, MHCID Capstone Project, UC Irvine  Spring 2024
+* Teaching Assistant, User Needs Analysis, UC Irvine Fall 2023
 
 **Undergrad Courses**
-* 2026 (Winter) Teaching Assistant, Advanced Topics in HCI, UC Irvine
-* 2019 (Winter) Teaching Assistant, Software Testing and Quality Assurance, UC Irvine
-* 2018 (Fall) Teaching Assistant, Project in HCI, UC Irvine
-* 2018 (Spring) Teaching Assistant, Computer Supported Cooperative Work, UC Irvine
-* 2018 (Winter) Teaching Assistant, Introduction to HCI, UC Irvine
+* Teaching Assistant, Advanced Topics in HCI, UC Irvine  Winter 2026
+* Teaching Assistant, Software Testing and Quality Assurance, UC Irvine  Winter 2019
+* Teaching Assistant, Project in HCI, UC Irvine  Fall 2018
+* Teaching Assistant, Computer Supported Cooperative Work, UC Irvine  Spring 2018
+* Teaching Assistant, Introduction to HCI, UC Irvine  Winter 2018
 
 Service 
 ======
-* 2026 External Reviewer, CSCW Rolling Submissions
-* 2026 Associate Chair, Poster Track, CSCW  
-* 2026 Session Chair for Ethics, Inclusivity, and Algorithms, CHI 
-* 2025 External Reviewer, CHI
-* 2025 Student Volunteer, Virtual ASSETS
-* 2025 Student Volunteer, Accessibility Task Force, CHI
-* 2024 External Reviewer, CHI
-* 2024 Student Volunteer, Accessibility Task Force, CHI
-* 2024 Human Guide for blind and low vision attendees, CSUN
-* 2024 Accessibility Coordinator, Accessibility Research Collective
-* 2021 Technical Coordinator, Women in Tech Summit (Virtual)
-* 2016 English Trainer, Tata Consultancy Services, Mumbai
+* Reviewer, CHI 2025, 2026, 2027
+* Reviewer, CSCW 2026 and rolling submissions
+* Volunteer, AccessUCI 2024, 2026
+* Virtual Student Volunteer, ASSETS 2025
+* Student Volunteer, Accessibility Task Force, CHI 2024, 2025
+* Human Guide Volunteer, CSUN 2024
+* Accessibility Coordinator, Accessibility Research Collective 2023-Present
+* Volunteer, Black Girls Code 2021
+* Technical Coordinator, Women in Tech Summit 2021
+* English Trainer, CSR Initiative at Tata Consultancy Services, Mumbai 2016
+
 
