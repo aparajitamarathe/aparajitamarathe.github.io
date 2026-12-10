@@ -8,11 +8,17 @@ redirect_from:
 
 Hello, I am Aparajita Marathe (a.k.a Apara)! 
 
-I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and am part of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). I bring justice-oriented values to my research, centering equity and inclusion as I investigate technological use and impact within diverse organizational contexts. My current projects explore how organizations shape equitable participation for people with disabilities. Using a variety of qualitative and quantitative methods, I aim to uncover challenges, highlight opportunities, and inform more inclusive design of socio-technical systems.
+I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and am part of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). 
+
+Working at the intersection of human-computer interaction (HCI), disability studies, and organizational scholarship, I am interested in how we can reimagine sociotechnical systems to foster more equitable and inclusive futures. My research advances an understanding of accessibility as an organizational practice, examining how accessibility is collectively understood, negotiated, and enacted through organizational structures, technologies, and everyday practices. 
+
+I draw on ethnographic, qualitative, and quantitative methods to examine these questions across diverse organizational contexts, from technology companies to nonprofit organizations.
+
+Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. My experiences in the technology industry inform my interest in the relationship between organizational commitments to inclusion and how they are negotiated and experienced in practice. 
 
 Latest News 
 ======
-- December, 2026: Presented my dissertation proposal to my committee
+- December, 2026: Presented dissertation proposal to my committee
 - November, 2026: Co-organizing a [Meet-up](https://www.linkedin.com/feed/update/urn:li:activity:7531033188308135936/) and [Workshop](https://www.linkedin.com/feed/update/urn:li:activity:7530684503518793729/) with my awesome collaborators at [CHI 2027](https://chi2027.acm.org) happening in Pittsburg, USA from May 10-14,2027! 
 - July, 2026: Participating in advanced pedagogical training through [DTEI Summer Graduate Scholars Program](https://dtei.uci.edu/opportunities/grads-postdocs/dtei-graduate-fellowship/) to explore ways for incorporating AI literacy in core HCI courses
 - June, 2026: Recipient of Dean's Dissertation Writing Fellowship
