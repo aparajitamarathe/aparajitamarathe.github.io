@@ -10,7 +10,7 @@ Hello, I am Aparajita Marathe (a.k.a Apara)!
 
 I am a fourth-year PhD Candidate at the University of California, Irvine. I'm advised by [Dr. Anne Marie Piper](https://ics.uci.edu/~ampiper/) and a member of the [Accessibility Research Collective](https://accessibility.ics.uci.edu). 
 
-Working at the intersection of human-computer interaction (HCI), disability studies, and organizational scholarship, I am interested in understanding and reimagining the sociotechnical conditions that shape equitable participation. My current research approaches accessibility as an organizational practice, examining how it is collectively negotiated and enacted in organizational life. 
+Working at the intersection of human-computer interaction (HCI), disability studies, and organizational scholarship, I am interested in understanding and reimagining the sociotechnical conditions that shape equitable participation. My current research approaches accessibility as an organizational practice, examining how it is collectively negotiated and enacted. 
 
 I draw on ethnographic, qualitative, and quantitative methods, paying attention to how people make sense of their worlds, how technologies mediate their interactions, and how institutional norms and priorities shape everyday practices.
 
