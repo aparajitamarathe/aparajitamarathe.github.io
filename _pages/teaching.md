@@ -8,14 +8,13 @@ redirect_from:
 ---
 
 Graduate Courses:
-- Introduction to MHCID
-- User Needs Analysis
-- Capstone Project
-
+- Introduction to MHCID (Fall 2024)
+- User Needs Analysis (Fall 2023)
+- Capstone Project (Spring 2024)
 
 Undergraduate Courses:
-- Advanced Topics in HCI
-- Introduction to Human Computer Interaction
-- Computer Supported Cooperative Work 
-- Project in HCI
-- Software Testing and Analysis, and Quality Assurance 
+- Advanced Topics in HCI (Winter 2026, 2027)
+- Introduction to Human Computer Interaction (Winter 2018)
+- Computer Supported Cooperative Work (Spring 2018)
+- Project in HCI (FAll 2018)
+- Software Testing and Analysis, and Quality Assurance (Winter 2019)
