@@ -14,7 +14,7 @@ Working at the intersection of human-computer interaction (HCI), disability stud
 
 I draw on ethnographic, qualitative, and quantitative methods, paying attention to how people make sense of their worlds, how technologies mediate their interactions, and how institutional norms and priorities shape everyday practices.
 
-Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. My experiences in the technology industry have shaped my interest in the interplay between technology, organizational practices, and equitable participation.
+Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. I draw on my experiences in the technology industry to examine the interplay between technology, organizational practices, and equitable participation.
 
 Latest News 
 ======
