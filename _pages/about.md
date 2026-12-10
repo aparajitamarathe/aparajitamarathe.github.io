@@ -12,6 +12,8 @@ I am a fourth-year PhD Candidate at the University of California, Irvine. I'm ad
 
 Latest News 
 ======
+- December, 2026: Presented my dissertation proposal to my committee
+- November, 2026: Co-organizing a [Meet-up](https://www.linkedin.com/feed/update/urn:li:activity:7531033188308135936/) and [Workshop](https://www.linkedin.com/feed/update/urn:li:activity:7530684503518793729/) with my awesome collaborators at [CHI 2027](https://chi2027.acm.org) happening in Pittsburg, USA from May 10-14,2027! 
 - July, 2026: Participating in advanced pedagogical training through [DTEI Summer Graduate Scholars Program](https://dtei.uci.edu/opportunities/grads-postdocs/dtei-graduate-fellowship/) to explore ways for incorporating AI literacy in core HCI courses
 - June, 2026: Recipient of Dean's Dissertation Writing Fellowship
 - June, 2026: Associate Chair for [Posters Track at CSCW 2026](https://cscw.acm.org/2026/program.html) 
