@@ -9,6 +9,10 @@ redirect_from:
 
 {% include base_path %}
 
+Download latest CV
+====== 
+[Aparajita Marathe CV 2026](https://drive.google.com/file/d/10FNEYPYkCduo6ZTuKl_mgQ6V1GElUUbI/view?usp=sharing)
+
 Education
 ======
 * 2023-Present Ph.D. in Informatics, **University of California Irvine**, USA
