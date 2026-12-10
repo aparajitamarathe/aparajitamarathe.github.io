@@ -14,7 +14,7 @@ My research sits at the intersection of human-computer interaction (HCI), disabi
 
 I primarily draw on qualitative methods, including interviews, discourse analysis, and ethnographic inquiry, to understand how people make sense of their worlds, how technologies mediate their interactions, and how institutional norms and priorities shape everyday practices.
 
-Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. I draw on my experiences in the technology industry to examine the interplay between technology, organizational practices, and equitable participation.
+Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. I draw on my experiences in the technology industry to reflect on the interplay between technology, organizational practices, and equitable participation.
 
 Latest News 
 ======
