@@ -12,7 +12,7 @@ I am a fourth-year PhD Candidate at the University of California, Irvine. I'm ad
 
 Working at the intersection of human-computer interaction (HCI), disability studies, and organizational scholarship, I am interested in understanding and reimagining the sociotechnical conditions that shape equitable participation. My current research approaches accessibility as an organizational practice, examining how it is understood, negotiated and enacted. 
 
-I draw on ethnographic, qualitative, and quantitative methods, paying attention to how people make sense of their worlds, how technologies mediate their interactions, and how institutional norms and priorities shape everyday practices.
+I primarily draw on qualitative methods, including interviews, discourse analysis, and ethnography, to understand how people make sense of their worlds, how technologies mediate their interactions, and how institutional norms and priorities shape everyday practices.
 
 Prior to pursuing my PhD, I worked as a Senior UX Researcher at MathWorks and as a Data Integration Analyst & Developer at Tata Consultancy Services. I draw on my experiences in the technology industry to examine the interplay between technology, organizational practices, and equitable participation.
 
